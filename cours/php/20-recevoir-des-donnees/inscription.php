@@ -21,6 +21,9 @@ if (isset($_POST['pseudo']) && !empty($_POST['pseudo'])) {
         <label for="pseudo">Choisir un pseudo :</label>
         <input type="text" id="pseudo" name="pseudo" required>
         <button type="submit">Valider</button>
+        <label for="pseudo">Choisir un nom d'équipe :</label>
+        <input type="text" id="pseudo" name="pseudo" required>
+        <button type="submit">Valider</button>
     </form>
 </body>
 
